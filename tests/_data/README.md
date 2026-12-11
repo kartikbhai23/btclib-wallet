@@ -1453,11 +1453,11 @@ gh search code "${tprv:?}"
 
 The check: `BDK_PSBT` and `BDK_TPRV`, their pieces joined, are in that
 body, the tprv right after the origin `[5159c173/86h/1h/0h]`, which the
-fingerprint and the path spell. This reads when the body was last edited,
-and an answer other than the one in its comment means it changed since:
+fingerprint and the path spell. This reads when the body was last edited
+(it was `2026-10-27T14:35:26Z` when transcribed), and an answer other than
+that means it changed since:
 
 ```shell
-# 2026-10-27T14:35:26Z when transcribed
 gh api graphql --jq .data.repository.issue.lastEditedAt -f query='
   query { repository(owner: "bitcoindevkit", name: "bdk_wallet") {
     issue(number: 610) { lastEditedAt } } }'
